@@ -72,9 +72,8 @@ Tavus builds the Conversational Video Interface (CVI), an end-to-end pipeline th
 
 Everything profiled for Tavus is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tavus/](https://apis.io/providers/tavus/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (21)
 
-- [Tavus API](https://apis.io/apis/tavus/tavus-api/) — The Tavus REST API powers personalized video generation and real-time Conversational Video Interface sessions. It exposes endpoints for replicas (Phoenix-4…
 - [Tavus Conversations API](https://apis.io/apis/tavus/tavus-conversations-api/) — The Conversations API from Tavus — 3 operation(s) for conversations.
 - [Tavus Documents API](https://apis.io/apis/tavus/tavus-documents-api/) — The Documents API from Tavus — 3 operation(s) for documents.
 - [Tavus Guardrails API](https://apis.io/apis/tavus/tavus-guardrails-api/) — The Guardrails API from Tavus — 2 operation(s) for guardrails.
@@ -86,11 +85,26 @@ Everything profiled for Tavus is published on APIs.io rather than in this reposi
 - [Tavus Transcriptions API](https://apis.io/apis/tavus/tavus-transcriptions-api/) — The Transcriptions API from Tavus — 2 operation(s) for transcriptions.
 - [Tavus Videos API](https://apis.io/apis/tavus/tavus-videos-api/) — The Videos API from Tavus — 3 operation(s) for videos.
 - [Tavus Voices API](https://apis.io/apis/tavus/tavus-voices-api/) — The Voices API from Tavus — 1 operation(s) for voices.
-- [Tavus Lip Sync API](https://apis.io/apis/tavus/tavus-lip-sync-api/) — The Lip Sync API from Tavus — 2 operation(s) for lip sync.
+- [Tavus Connectors API](https://apis.io/apis/tavus/tavus-connectors-api/) — The Connectors API from Tavus, for connectors.
+- [Tavus Content Verification API](https://apis.io/apis/tavus/tavus-content-verification-api/) — The Content Verification API from Tavus, for content verification.
+- [Tavus Deployments API](https://apis.io/apis/tavus/tavus-deployments-api/) — The Deployments API from Tavus, for deployments.
+- [Tavus Faces API](https://apis.io/apis/tavus/tavus-faces-api/) — The Faces API from Tavus, for faces.
+- [Tavus Memory Stores API](https://apis.io/apis/tavus/tavus-memory-stores-api/) — The Memory Stores API from Tavus, for memory stores.
+- [Tavus PAL Tools API](https://apis.io/apis/tavus/tavus-pal-tools-api/) — The PAL Tools API from Tavus, for pal tools.
+- [Tavus PALs API](https://apis.io/apis/tavus/tavus-pals-api/) — The PALs API from Tavus, for pals.
+- [Tavus Skills API](https://apis.io/apis/tavus/tavus-skills-api/) — The Skills API from Tavus, for skills.
+- [Tavus Tools API](https://apis.io/apis/tavus/tavus-tools-api/) — The Tools API from Tavus, for tools.
+- [Tavus Lip Sync API](https://apis.io/apis/tavus/tavus-lip-sync-api/) — The Lip Sync API from Tavus, for lip sync.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tavus Webhooks](https://apis.io/asyncapis/tavus/tavus-webhooks/)
 
 #### MCP servers (1)
 
@@ -103,6 +117,23 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Tavus Agentic Access](https://apis.io/agentic-access/tavus/tavus-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [canvasInteractionRequest](https://apis.io/schemas/tavus/tavus-canvas-interaction-request/)
+- [connector](https://apis.io/schemas/tavus/tavus-connector/)
+- [ContentVerification](https://apis.io/schemas/tavus/tavus-content-verification/)
+- [deployment](https://apis.io/schemas/tavus/tavus-deployment/)
+- [recording_storage_config](https://apis.io/schemas/tavus/tavus-recording-storage-config/)
+- [tool](https://apis.io/schemas/tavus/tavus-tool/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tavus Context](https://apis.io/jsonld/tavus/tavus-context/)
 
 #### Collections (13)
 
@@ -122,6 +153,12 @@ Postman and Open Collection request collections.
 - [Tavus Developer API Collection Conversations Videos API](https://apis.io/collections/tavus/open-tavus-videos-api/)
 - [Tavus Developer API Collection Conversations Voices API](https://apis.io/collections/tavus/open-tavus-voices-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tavus API Rules](https://apis.io/rules/tavus/tavus-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -130,11 +167,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Tavus Domain Security](https://apis.io/security/tavus/tavus-domain-security/)
 - [Tavus Trust Center](https://apis.io/security/tavus/tavus-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Tavus Plans Pricing](https://apis.io/plans/tavus/tavus-plans-pricing/)
+- [Tavus Price Estimates](https://apis.io/plans/tavus/tavus-price-estimates/)
 
 #### Rate limits (1)
 
@@ -154,27 +192,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.tavus.io)
 - [Documentation](https://docs.tavus.io)
+- [Getting started](https://docs.tavus.io/sections/onboarding-guide/pal-strategies)
 - [Pricing](https://www.tavus.io/pricing)
-- [Changelog](https://docs.tavus.io/changelog)
+- [Support](https://www.tavus.io/support)
 - [Blog](https://www.tavus.io/blog)
-- [Terms of service](https://www.tavus.io/legal/terms-of-service)
-- [Privacy policy](https://www.tavus.io/legal/privacy-policy)
+- [Compliance](https://trust.tavus.io/)
+- [Terms of service](https://www.tavus.io/terms-of-service)
+- [Privacy policy](https://www.tavus.io/privacy-policy)
 - [GitHub](https://github.com/Tavus-Engineering)
+- [Status](https://status.tavus.io)
 
 ## API Evangelist rating
 
-**Kin Score 39.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 53.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 57.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 42.9 |
-| Access clarity | 36.8 |
+| Access clarity | 61.7 |
 
-**Agent readiness 50.6** — agent-ready (gated down from agent-native)
+**Agent readiness 52.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -192,15 +233,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — AI & Biometrics
+**Regulatory alignment 10.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tavus/](https://apis.io/providers/tavus/).
 
