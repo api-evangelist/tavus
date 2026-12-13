@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tavus builds the Conversational Video Interface (CVI), an end-to-end pipeline that combines AI behavior with lifelike digital humans for real-time video conversations. The platform lets developers create personal AI replicas from a short video or a single image (Phoenix-4 and image-to-replica), generate async personalized videos, and run real-time conversational sessions backed by configurable personas, custom LLMs, tools, and document knowledge bases. Tavus targets product teams embedding human-like AI into sales, support, healthcare, education, and recruiting experiences, and monetizes through usage-based developer pricing and enterprise contracts.
+Tavus builds the Conversational Video Interface (CVI), an end‑to‑end platform that combines advanced AI behavior with lifelike digital humans to enable real‑time, face‑to‑face video conversations. Developers can create personal AI replicas from a short video or a single image using the Phoenix‑4 model or image‑to‑replica technology, generate asynchronous personalized videos, and run live conversational sessions backed by configurable personas, custom large language models, tool integrations, and document knowledge bases. The service targets product teams looking to embed human‑like AI into sales, support, healthcare, education, and recruiting experiences, offering usage‑based developer pricing and enterprise contracts for scalable deployment across industries.
 
 **Areas:** Artificial Intelligence · Generative AI · Video · Conversational AI · Avatars · Replicas · Personalization · Real-Time · CVI · Webhook
 
@@ -118,16 +118,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Tavus Agentic Access](https://apis.io/agentic-access/tavus/tavus-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
 - [canvasInteractionRequest](https://apis.io/schemas/tavus/tavus-canvas-interaction-request/)
+- [conferencingLayer](https://apis.io/schemas/tavus/tavus-conferencing-layer/)
+- [conferencingUsernameCheck](https://apis.io/schemas/tavus/tavus-conferencing-username-check/)
 - [connector](https://apis.io/schemas/tavus/tavus-connector/)
 - [ContentVerification](https://apis.io/schemas/tavus/tavus-content-verification/)
 - [deployment](https://apis.io/schemas/tavus/tavus-deployment/)
+- [learnedMemory](https://apis.io/schemas/tavus/tavus-learned-memory/)
+- [memoryStore](https://apis.io/schemas/tavus/tavus-memory-store/)
+- [memoryStoreSummary](https://apis.io/schemas/tavus/tavus-memory-store-summary/)
+- [pinnedMemory](https://apis.io/schemas/tavus/tavus-pinned-memory/)
 - [recording_storage_config](https://apis.io/schemas/tavus/tavus-recording-storage-config/)
+- [SkillAttachment](https://apis.io/schemas/tavus/tavus-skill-attachment/)
 - [tool](https://apis.io/schemas/tavus/tavus-tool/)
+- [Voice](https://apis.io/schemas/tavus/tavus-voice/)
 
 #### JSON-LD (1)
 
